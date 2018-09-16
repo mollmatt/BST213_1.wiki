@@ -1,4 +1,5 @@
-<u>**Welcome to the BST213_1 wiki!**</u>
+##<u>**Welcome to the BST213_1 wiki!**</u>
+
 <br> </br>
 This page allows me to share my work and R code with other students and my TAs. 
 <br></br>
